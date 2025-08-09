@@ -1,0 +1,2 @@
+rootProject.name = 'ExpenseOCR'
+include(':app')
